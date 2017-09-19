@@ -1,5 +1,9 @@
 
 # START GUIDE
+0. Install dependencies
+```
+sudo apt-get install gcc-arm-none-eabi
+```
 
 1. Clone the repository 
 ```
