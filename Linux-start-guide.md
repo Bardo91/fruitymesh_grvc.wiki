@@ -6,7 +6,7 @@
 https://github.com/Bardo91/fruitymesh_grvc
 ```
 
-2. Go to file  `setup.sh` and modify line `14` with the base path of the repository and line `37` with your user and repository folder name.
+2. Go to file  `setup.sh` and modify line `14` with the base path of the repository.
 
 4. Run `setup.sh`
 ```
@@ -17,7 +17,7 @@ https://github.com/Bardo91/fruitymesh_grvc
 ```
 cd projects/fruitmesh
 ```
-6. Open `Makefile` and modify line 13 with the right folder (change nrf with your repository folder name)
+6. Open `Makefile` and modify line 13 with the right folder (change nrf with your repository folder name) and line `37` with your user and repository folder name.
 
 7. Compile 
 ```
