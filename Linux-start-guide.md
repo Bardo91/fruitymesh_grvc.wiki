@@ -3,7 +3,6 @@
 0. Install dependencies
 ```
 sudo apt-get install gcc-arm-none-eabi
-sudo apt-get install lib32stdc++6
 ```
 and download [SEGGER tools](https://www.segger.com/downloads/jlink/) for linux
 
