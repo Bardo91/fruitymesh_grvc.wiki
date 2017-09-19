@@ -2,9 +2,25 @@
 
 # START GUIDE
 
-Clone the repository 
+1. Clone the repository 
 ```
 https://github.com/Bardo91/fruitymesh_grvc
 ```
 
-Go to file  `setup.sh` and modify line `14` with the base path of the repository
+2. Go to file  `setup.sh` and modify line `14` with the base path of the repository
+
+3. Go to folder ./projects/fruitmesh
+```
+cd projects/fruitmesh
+```
+4. Open `Makefile` and modify line 13 with the right folder (change nrf with your repository folder name)
+
+5. Compile 
+```
+make
+```
+
+6. Flash the device
+```
+make flash
+```
