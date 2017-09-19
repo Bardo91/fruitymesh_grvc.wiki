@@ -3,8 +3,9 @@
 0. Install dependencies
 ```
 sudo apt-get install gcc-arm-none-eabi
+sudo apt-get install lib32stdc++6
 ```
-and download [JLint-ARM](http://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.tools%2Fdita%2Ftools%2Fnrf5x_command_line_tools%2Fnrf5x_installation.html) for linux
+and download [SEGGER tools](https://www.segger.com/downloads/jlink/) for linux
 
 1. Clone the repository 
 ```
